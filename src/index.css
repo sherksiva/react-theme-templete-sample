@@ -119,6 +119,7 @@ code {
   --color-bg: #ffffff;
   --color-text: #222220;
   --color-primary: #abf19d; /* Blue */
+  --color-border: 2px solid black;
 }
 
 /* Dark Theme */
@@ -126,6 +127,7 @@ code {
   --color-bg: #0a0a0a;
   --color-text: #f5f5f5;
   --color-primary: #60a5fa;
+  --color-border: 2px solid white;
 }
 
 /* Midnight / Neon Theme */
@@ -133,6 +135,7 @@ code {
   --color-bg: #0f172a;
   --color-text: #f8fafc;
   --color-primary: #a855f7; /* Purple */
+  --color-border: 2px solid white;
 }
 
 /* Global Application Reset */
