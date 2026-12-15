@@ -26,7 +26,7 @@ export default function App() {
               borderRadius: '4px',
               textTransform: 'capitalize',
               fontWeight: theme === t ? 'bold' : 'normal',
-              outline: theme === t ? '2px solid white' : 'none'
+              outline: theme === t ? 'var(--color-border)' : 'none'
             }}
           >
             {t}
